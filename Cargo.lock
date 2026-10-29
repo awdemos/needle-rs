@@ -620,6 +620,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "needle-substrate"
+version = "3.0.1"
+dependencies = [
+ "clap",
+ "half",
+ "needle-agent",
+ "needle-format",
+ "needle-model",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "needle-tokenizer"
 version = "3.0.1"
 dependencies = [

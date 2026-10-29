@@ -1,0 +1,22 @@
+[package]
+name = "needle-substrate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Exact compute substrate for Needle 3: weight-programmed digit-serial ALU (add/sub/mul/div), driver protocol, and .cact archive attachment"
+
+[dependencies]
+needle-format = { path = "../needle-format" }
+needle-agent = { path = "../needle-agent" }
+half = "2"
+serde = { workspace = true }
+serde_json = { workspace = true }
+clap = { workspace = true }
+
+[dev-dependencies]
+needle-model = { path = "../needle-model" }
+
+[[bin]]
+name = "needle-substrate"
+path = "src/main.rs"

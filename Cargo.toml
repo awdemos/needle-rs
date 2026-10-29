@@ -7,6 +7,7 @@ members = [
     "crates/needle-engine",
     "crates/needle-agent",
     "crates/needle-build",
+    "crates/needle-substrate",
     "crates/needle-cli",
     "examples/smart_home",
 ]

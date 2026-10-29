@@ -25,9 +25,11 @@ pub const DTYPE_RAW: u8 = 4;
 pub const TERNARY_RECORD_BITS: u32 = 5;
 
 const HEADER_U32S: usize = 48;
-const HEADER_LEN: usize = HEADER_U32S * 4 + 4;
+/// Header size in bytes: 48 u32 fields + rope_theta. Public so archive
+/// surgery (e.g. appending substrate attachments) can re-derive the layout.
+pub const HEADER_LEN: usize = HEADER_U32S * 4 + 4;
 /// struct.calcsize("<BBHIIIIQQII")
-const REC_LEN: usize = 44;
+pub const REC_LEN: usize = 44;
 
 pub(crate) const CB2: usize = 4;
 pub(crate) const CB3: usize = 8;
