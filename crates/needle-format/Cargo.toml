@@ -7,4 +7,6 @@ license.workspace = true
 
 [dependencies]
 half.workspace = true
+
+[dev-dependencies]
 serde_json = "1"

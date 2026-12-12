@@ -2,3 +2,4 @@
 /models
 /.oracle-venv
 __pycache__
+.desloppify/

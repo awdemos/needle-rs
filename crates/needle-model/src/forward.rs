@@ -347,9 +347,7 @@ impl Model {
                             );
                     }
                 }
-                for i in 0..d {
-                    b.u[i] = 0.0;
-                }
+                b.u[..d].fill(0.0);
                 for lane_i in 0..n {
                     let w = b.hpre[lane_i];
                     let seg = &stream[lane_i * d..(lane_i + 1) * d];
