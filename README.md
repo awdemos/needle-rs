@@ -1,12 +1,5 @@
 # needle-rs
 
-<!-- product-intro-video -->
-<a href="https://github.com/awdemos/needle-rs/releases/download/intro-video/awdemos-needle-rs-intro.mp4?v=3"><img src="https://github.com/awdemos/needle-rs/releases/download/intro-video/awdemos-needle-rs-preview.gif?v=3" alt="Needle RS intro video preview (click for full video with sound)" width="100%"></a>
-
-<p align="center"><a href="https://github.com/awdemos/needle-rs/releases/download/intro-video/awdemos-needle-rs-intro.mp4?v=3">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/needle-rs/releases/download/intro-video/awdemos-needle-rs-poster.jpg?v=3">Poster image</a></p>
-<!-- /product-intro-video -->
-
-
 A Rust port of [Needle 3](https://github.com/awdemos/needle) (Cactus Compute), the on-device model for tool calling, device control, and structured extraction. This workspace reads the same `.cact` weight archives and runs inference in pure Rust: no native engine, no JAX, no native SentencePiece library. Current workspace version is 3.0.1.
 
 > **Disclaimer:** needle-rs is a community project. It is not affiliated with, endorsed by, or supported by Cactus Compute (the developers of Needle), and it is not an official Rust implementation of Needle. Trademarks and model weights belong to their respective owners; weights are downloaded from the upstream project's published channels.
