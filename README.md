@@ -1,5 +1,7 @@
 # needle-rs
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 A Rust port of [Needle 3](https://github.com/awdemos/needle) (Cactus Compute), the on-device model for tool calling, device control, and structured extraction. This workspace reads the same `.cact` weight archives and runs inference in pure Rust: no native engine, no JAX, no native SentencePiece library. Current workspace version is 3.0.1.
 
 > **Disclaimer:** needle-rs is a community project. It is not affiliated with, endorsed by, or supported by Cactus Compute (the developers of Needle), and it is not an official Rust implementation of Needle. Trademarks and model weights belong to their respective owners; weights are downloaded from the upstream project's published channels.
